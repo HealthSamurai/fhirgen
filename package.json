@@ -1,0 +1,23 @@
+{
+  "name": "genfhir",
+  "version": "1.0.0",
+  "description": "FHIR data generation project",
+  "main": "dist/gen.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/gen.js",
+    "dev": "ts-node src/gen.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.7.0",
+    "moment": "^2.30.1",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "@types/moment": "^2.13.0",
+    "@types/node": "^20.11.24",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
